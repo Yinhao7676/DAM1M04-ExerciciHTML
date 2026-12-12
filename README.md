@@ -41,3 +41,9 @@ Afegida la secció Children of the Sun amb portada local, resum, fitxa oficial i
 ## Pas 7: novetats
 
 Afegides dues targetes amb número, títol, resum i enllaç a Música. Flex-wrap permet que saltin de línia quan falta espai; en mòbil es redueix el padding. Les ancles internes de Música s’afegiran quan existeixin els seus destins. Recursos, estructura i enllaços locals comprovats estàticament; prova visual pendent.
+
+## Pas 8: animacions i controls
+
+Afegits vinil, resplendor i ona SVG amb tres keyframes, controls per pausar el moviment i reduir la llum, i entrada de seccions vinculada a l’scroll sota @supports. La pausa utilitza animation-play-state i es respecta prefers-reduced-motion. Verificador estàtic de fase 2 superat; les proves visuals es documenten només quan es fan.
+
+Prova real del pas 8 al navegador integrat: el control de pausa deixa el vinil en estat paused; el control de llum porta l’opacitat del resplendor a zero. Les imatges carreguen i el document no desborda horitzontalment en la mida d’escriptori utilitzada.
