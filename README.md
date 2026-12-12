@@ -1,1 +1,19 @@
-# DAM1M04-ExerciciHTML
+# Jay Chou · DAM1M04-ExerciciHTML
+
+Reconstrucció en curs de la part de Yinhao, amb assistència d’IA, a la branca Yinhao. Els commits anteriors es conserven.
+
+## Pas 1: estructura i metadades
+
+Les pàgines index.html i musica.html tenen idioma català, codificació UTF-8, viewport, títols propis i descripció. Enllacen els dos CSS externs i les fonts DM Sans i Barlow Condensed de Google Fonts; la marca SVG local s’utilitza com a favicon.
+
+El contingut encara és bàsic. Els colors, la tipografia aplicada, la navegació, les seccions i les animacions s’afegiran en passos posteriors. Els CSS només tenen comentaris de preparació.
+
+## Repartiment
+
+Yinhao: identitat visual, capçalera i menú, inici, música, animacions i adaptació d’aquestes pàgines. Diego: història, concerts, contacte i ampliació del peu amb xarxes socials. Aquesta reconstrucció no modifica les pàgines ni la branca de Diego.
+
+No s’ha fet merge a main ni publicació a Proxmox. La versió conjunta s’integrarà i es provarà més endavant.
+
+## Comprovació d’aquest pas
+
+Comprovació estàtica dels metadades, un h1 per pàgina, existència dels CSS i del favicon. Encara no s’ha fet una verificació visual d’aquesta reconstrucció. Les fonts externes necessiten Internet.
