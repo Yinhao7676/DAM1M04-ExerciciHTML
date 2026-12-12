@@ -1,1 +1,72 @@
-/* Estilos propios de Inici y Música. Se completan en los siguientes pasos. */
+/* Inici: Flexbox, fotografías locales y controles sin JavaScript. */
+.hero { position: relative; padding-top: 24px; padding-bottom: 90px; overflow: clip; }
+.controls-hero { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 10px; margin-bottom: 36px; }
+.interruptor { display: inline-flex; align-items: center; min-height: 44px; padding: 8px 14px; border: 1px solid var(--vora); border-radius: 30px; color: var(--suau); font-size: 12px; cursor: pointer; transition: background-color .2s, color .2s; }
+.interruptor:hover { color: var(--text); border-color: var(--accent); }
+#pausa-hero:checked ~ .controls-hero label[for="pausa-hero"],
+#efectes-hero:checked ~ .controls-hero label[for="efectes-hero"] { background: var(--accent); color: var(--fons); }
+#pausa-hero:focus-visible ~ .controls-hero label[for="pausa-hero"],
+#efectes-hero:focus-visible ~ .controls-hero label[for="efectes-hero"] { outline: 2px solid var(--accent); outline-offset: 4px; }
+.hero-cos { display: flex; align-items: center; gap: 64px; }
+.hero-text { flex: 1.2; min-width: 0; }
+.hero h1 { font-size: clamp(68px, 7.6vw, 110px); letter-spacing: -1px; }
+.hero h1 span { color: var(--accent); }
+.accions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 32px; }
+.ona { display: block; width: 100%; max-width: 480px; height: 70px; margin-top: 40px; overflow: visible; }
+.ona path { fill: none; stroke: var(--accent); stroke-width: 2; stroke-linecap: round; stroke-dasharray: 1000; animation: tracar-ona 5s ease-in-out infinite alternate; }
+.hero-visual { position: relative; flex: 1; min-width: 0; padding: 20px 30px 20px 0; isolation: isolate; }
+.hero-foto { position: relative; z-index: 1; width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; object-position: center; border-radius: 140px 140px 12px 12px; filter: saturate(.75); }
+.halo { position: absolute; inset: -20px; z-index: 0; border-radius: 50%; background: radial-gradient(ellipse, #b83e3566, transparent 70%); animation: respirar 5s ease-in-out infinite alternate; transition: opacity .3s; }
+.vinil { position: absolute; right: 0; bottom: 56px; z-index: 2; width: 128px; height: 128px; display: flex; align-items: center; justify-content: center; border-radius: 50%; border: 8px solid #27272c; background: repeating-radial-gradient(circle, #15151a 0 3px, #33333b 4px 5px); box-shadow: 0 8px 28px #0008; animation: gir-disc 12s linear infinite; }
+.vinil span { display: flex; align-items: center; justify-content: center; width: 52px; height: 52px; border-radius: 50%; background: var(--accent); color: var(--fons); font-weight: 700; }
+.peu-foto { margin: 14px 0 0; color: var(--suau); font-size: 11px; letter-spacing: 1px; text-transform: uppercase; }
+/* El checkbox pausa todas las animaciones de dentro del hero. */
+#pausa-hero:checked ~ .hero-cos * { animation-play-state: paused; }
+/* El segundo checkbox reduce la iluminación sin alterar el contenido. */
+#efectes-hero:checked ~ .hero-cos .halo { opacity: 0; }
+.nou-disc { background: #e7ddd0; color: #242025; }
+.nou-disc .etiqueta { color: #8d342b; }
+.nou-disc .entradeta { color: #554c51; }
+.nou-disc .boto { background: #242025; border-color: #242025; color: white; }
+.nou-disc .boto:hover { background: transparent; color: #242025; }
+.destacat { display: flex; align-items: center; gap: 80px; }
+.portada-destacada { flex: 1; width: 40%; max-width: 410px; aspect-ratio: 1; object-fit: contain; border-radius: 6px; box-shadow: 0 14px 30px #24202520; }
+.destacat-text { flex: 1; min-width: 0; }
+.destacat h2 { font-size: clamp(48px, 5vw, 76px); }
+.enllac-font { display: block; width: fit-content; margin-top: 20px; font-size: 12px; }
+.novetats { display: flex; flex-wrap: wrap; gap: 24px; }
+.novetat { position: relative; flex: 1 1 320px; min-width: 0; padding: 32px; border: 1px solid var(--vora); border-radius: 10px; background: var(--superficie); }
+.novetat h3 { max-width: 350px; margin-bottom: 20px; }
+.novetat > p:not(.etiqueta) { color: var(--suau); }
+.numero-noticia { display: block; margin-bottom: 24px; color: var(--accent); font-family: 'Barlow Condensed', sans-serif; font-size: 48px; line-height: 1; }
+/* Tres keyframes del hero; la cuarta animación se vincula al scroll. */
+@keyframes gir-disc { to { transform: rotate(360deg); } }
+@keyframes tracar-ona { from { stroke-dashoffset: 1000; } to { stroke-dashoffset: 0; } }
+@keyframes respirar { from { transform: scale(.85); } to { transform: scale(1.12); } }
+@keyframes pujar { from { opacity: .2; transform: translateY(36px); } to { opacity: 1; transform: translateY(0); } }
+/* Si el navegador no soporta scroll-driven animations, el contenido sigue visible. */
+@supports (animation-timeline: view()) {
+    .revela { animation: pujar linear both; animation-timeline: view(); animation-range: entry 0% entry 100%; }
+}
+@media (max-width: 1000px) {
+    .hero-cos { gap: 32px; }
+    .hero h1 { font-size: 76px; }
+    .destacat { gap: 40px; }
+}
+@media (max-width: 767px) {
+    .hero { padding-top: 20px; padding-bottom: 64px; }
+    .controls-hero { justify-content: flex-start; margin-bottom: 32px; }
+    .hero-cos { flex-direction: column; align-items: stretch; gap: 28px; }
+    .hero h1 { font-size: clamp(56px, 14vw, 80px); }
+    .hero-visual { flex: auto; width: 100%; max-width: 430px; margin: 0 auto; padding-right: 20px; }
+    .vinil { width: 100px; height: 100px; bottom: 60px; }
+    .vinil span { width: 40px; height: 40px; font-size: 13px; }
+    .ona { margin-top: 24px; height: 50px; }
+    .destacat { flex-direction: column; align-items: stretch; gap: 40px; }
+    .portada-destacada { flex: auto; width: 100%; align-self: center; }
+    .novetat { padding: 24px; }
+}
+@media (prefers-reduced-motion: reduce) {
+    .hero-cos *, .revela { animation: none !important; }
+    .interruptor, .halo { transition: none; }
+}

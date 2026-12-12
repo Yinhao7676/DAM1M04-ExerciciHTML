@@ -33,11 +33,71 @@
         </nav>
     </div>
 </header>
-<main id="contingut" class="contenidor introduccio">
-    <p class="etiqueta">Cantant · Compositor · Productor</p>
-    <h1>Jay Chou</h1>
-    <p class="entradeta">Descobreix la música i la trajectòria de Jay Chou.</p>
-    <a class="boto" href="musica.html">Explora la seva música <span aria-hidden="true">↗</span></a>
+<main id="contingut">
+    <section class="hero contenidor" aria-labelledby="titol-hero">
+        <!-- Dos controles reales sin JavaScript: pausa del movimiento y reducción de luz. -->
+        <input class="control" type="checkbox" id="pausa-hero">
+        <input class="control" type="checkbox" id="efectes-hero">
+        <div class="controls-hero">
+            <label class="interruptor" for="pausa-hero">Pausa l’animació</label>
+            <label class="interruptor" for="efectes-hero">Redueix la llum</label>
+        </div>
+        <div class="hero-cos">
+            <div class="hero-text">
+                <p class="etiqueta">Jay Chou · 周杰倫 · Des de 2000</p>
+                <h1 id="titol-hero">UNA VEU.<br><span>MIL UNIVERSOS.</span></h1>
+                <p class="entradeta">Descobreix la música i la trajectòria de Jay Chou. Melodies de piano, ritmes urbans i una manera pròpia d’explicar històries.</p>
+                <div class="accions">
+                    <a class="boto" href="musica.html">Explora la música <span aria-hidden="true">↗</span></a>
+                    <a class="boto boto-secundari" href="#nou-disc">El nou àlbum <span aria-hidden="true">↓</span></a>
+                </div>
+                <!-- La línea SVG se dibuja progresivamente con CSS. -->
+                <svg class="ona" viewBox="0 0 480 80" aria-hidden="true">
+                    <path d="M0 40H45L65 30L80 50L100 15L120 65L140 25L160 55L180 35H215L235 5L255 75L275 20L295 60L315 30L335 50L355 40H480"/>
+                </svg>
+            </div>
+            <div class="hero-visual">
+                <div class="halo" aria-hidden="true"></div>
+                <img class="hero-foto" src="imatges/jay-estudi.jpg" width="1200" height="1500" alt="Fotografia promocional de Jay Chou per a Children of the Sun">
+                <div class="vinil" aria-hidden="true"><span>JC</span></div>
+                <p class="peu-foto">Música que travessa generacions.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="nou-disc seccio" id="nou-disc" aria-labelledby="titol-disc">
+        <div class="contenidor destacat revela">
+            <img class="portada-destacada" src="imatges/children-of-the-sun.jpg" width="600" height="600" alt="Portada de Children of the Sun de Jay Chou" loading="lazy">
+            <div class="destacat-text">
+                <p class="etiqueta">Un nou capítol · Àlbum 2026</p>
+                <h2 id="titol-disc">CHILDREN<br>OF THE SUN</h2>
+                <p class="entradeta">Una nova mirada al seu univers musical, amb dotze noves composicions i Christmas Star com a tema addicional.</p>
+                <a class="boto" href="musica.html#discografia">Descobreix el disc <span aria-hidden="true">↗</span></a>
+                <a class="enllac-font" href="https://www.jvrmusic.com/artist/gallery/detail/2037128764168736768?type=album">Fitxa oficial a JVR Music</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="contenidor seccio" id="novetats" aria-labelledby="titol-novetats">
+        <p class="etiqueta">El seu univers, al dia</p>
+        <h2 id="titol-novetats">PER CONTINUAR ESCOLTANT.</h2>
+        <div class="novetats">
+            <article class="novetat revela">
+                <span class="numero-noticia" aria-hidden="true">01</span>
+                <p class="etiqueta">Novetat discogràfica · 2026</p>
+                <h3>La llum d’un nou disc</h3>
+                <p>Children of the Sun amplia una discografia que va començar l’any 2000. Descobreix-ne la portada i l’univers visual.</p>
+                <a href="musica.html#discografia">Explora la discografia <span aria-hidden="true">↗</span></a>
+            </article>
+            <article class="novetat revela">
+                <span class="numero-noticia" aria-hidden="true">02</span>
+                <p class="etiqueta">Escolta i descobreix</p>
+                <h3>Dels àlbums als senzills</h3>
+                <p>Alterna les dues seleccions de música i continua el viatge amb el reproductor de Spotify.</p>
+                <a href="musica.html#escolta">Ves al reproductor <span aria-hidden="true">↗</span></a>
+            </article>
+        </div>
+    </section>
 </main>
 <footer class="peu">
     <div class="contenidor"><p>© 2026 Jay Chou · Projecte acadèmic de Yinhao i Diego</p></div>

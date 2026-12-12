@@ -6,7 +6,7 @@ Projecte musical acadèmic en català de Yinhao Chen i Diego. Implementació ass
 
 Part de Yinhao: identitat visual, capçalera i menú, inici, música, animacions i adaptació d'aquestes pàgines. Part de Diego: història, concerts, contacte i ampliació del peu amb les xarxes socials.
 
-En aquesta fase ja hi ha la base visual compartida i el menú mòbil amb checkbox. Els següents passos completen Inici i Música.
+Ja hi ha la base visual compartida, el menú mòbil amb checkbox i la portada amb fotografia, novetats i promoció del disc. Música es completa en el següent pas.
 
 - `index.html` i `musica.html`: pàgines de Yinhao.
 - `base.css`: colors, tipografia, components i menú comú.
@@ -23,3 +23,7 @@ Obre la carpeta amb VS Code i utilitza Live Server sobre `index.html`. No cal in
 Els enllaços a `historia.html`, `concerts.html` i `contacte.html` es resolen en integrar les pàgines de Diego. En aquesta branca no s'afegeixen ni s'editen aquests tres fitxers. El peu compartit té copyright; Diego hi completarà les xarxes segons el repartiment.
 
 No s'ha fet merge a `main` ni s'ha actualitzat la publicació de Proxmox amb aquesta branca. La versió conjunta s'ha de provar i publicar després de revisar les dues aportacions.
+
+## Animacions de la portada
+
+El vinil gira, la línia SVG es dibuixa i el fons respira amb tres keyframes CSS. «Pausa l’animació» utilitza animation-play-state; «Redueix la llum» oculta el resplendor. Les seccions inferiors tenen una entrada vinculada al scroll sota @supports; si el navegador no ho suporta, el contingut es manté visible. Es respecta prefers-reduced-motion.
