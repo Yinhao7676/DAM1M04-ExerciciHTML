@@ -17,3 +17,7 @@ No s’ha fet merge a main ni publicació a Proxmox. La versió conjunta s’int
 ## Comprovació d’aquest pas
 
 Comprovació estàtica dels metadades, un h1 per pàgina, existència dels CSS i del favicon. Encara no s’ha fet una verificació visual d’aquesta reconstrucció. Les fonts externes necessiten Internet.
+
+## Pas 2: identitat visual
+
+Afegits colors compartits, tipografia, contenidor centrat, estils dels títols i botons, hover i focus visible. La capçalera i el menú encara estan pendents. S’ha comprovat l’equilibri de claus del CSS i l’absència de Grid i estils interns.
