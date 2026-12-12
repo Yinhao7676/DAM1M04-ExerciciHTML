@@ -25,3 +25,7 @@ Afegits colors compartits, tipografia, contenidor centrat, estils dels títols i
 ## Pas 3: capçalera i navegació
 
 Afegits marca local, cinc enllaços, pàgina actual amb aria-current, capçalera sticky, enllaç per saltar al contingut i copyright mínim. Els h1 són ara dins del main. Comprovació estàtica de cinc enllaços, un h1 i una pàgina actual per document. El menú mòbil i les pàgines de Diego continuen pendents.
+
+## Pas 4: menú mòbil
+
+Afegits checkbox accessible, etiqueta Menú, desplegament amb :checked, focus visible, transicions i adaptació comuna a 1000 i 767 píxels. La preferència de moviment reduït desactiva transicions. Els fitxers css/base.css i css/pagines.css importen els estils arrel per compatibilitat amb les rutes de Diego. El verificador estàtic de la fase 1 comprova controls, etiquetes, navegació, recursos i regles responsive; la prova visual queda pendent.

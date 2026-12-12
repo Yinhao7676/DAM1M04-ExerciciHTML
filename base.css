@@ -57,7 +57,18 @@ p { margin: 0 0 20px; }
 .boto-secundari { background: transparent; color: var(--text); border-color: var(--vora); }
 .boto-secundari:hover { border-color: var(--accent); }
 
-/* Capçalera i navegació d’escriptori; el menú mòbil arriba al següent pas. */
+/* Radio/checkbox invisibles a la vista, pero utilizables con Tab. */
+.control {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    border: 0;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+}
 .saltar { position: absolute; top: -100px; left: 20px; z-index: 30; padding: 12px; background: var(--text); color: var(--fons); }
 .saltar:focus { top: 12px; }
 .capcalera { position: sticky; top: 0; z-index: 20; background: #101014f5; border-bottom: 1px solid var(--vora); }
@@ -68,5 +79,36 @@ p { margin: 0 0 20px; }
 .navegacio { display: flex; align-items: center; gap: 26px; }
 .navegacio a { padding: 14px 0; font-size: 14px; text-decoration: none; border-bottom: 2px solid transparent; }
 .navegacio a:hover, .navegacio a[aria-current="page"] { color: var(--accent); border-bottom-color: var(--accent); }
+.boto-menu { display: none; padding: 10px 14px; border: 1px solid var(--vora); border-radius: 6px; cursor: pointer; }
+#menu-obert:focus-visible + .boto-menu { outline: 2px solid var(--accent); outline-offset: 4px; }
 .peu { padding: 28px 0; border-top: 1px solid var(--vora); color: var(--suau); font-size: 12px; }
 .peu p { text-align: right; margin: 0; }
+
+/* Dos puntos de adaptación: tableta y móvil. */
+@media (max-width: 1000px) {
+    .navegacio { gap: 18px; }
+    .capcalera-interior { gap: 18px; }
+}
+@media (max-width: 767px) {
+    .contenidor { padding-left: 20px; padding-right: 20px; }
+    .capcalera-interior { min-height: 76px; flex-wrap: wrap; padding-top: 14px; padding-bottom: 14px; gap: 0 12px; }
+    .marca { font-size: 14px; }
+    .boto-menu { display: inline-flex; gap: 8px; align-items: center; min-height: 44px; }
+    .navegacio {
+        flex-basis: 100%;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+        max-height: 0;
+        overflow: hidden;
+        visibility: hidden;
+        transition: max-height .35s ease, visibility .35s;
+    }
+    #menu-obert:checked ~ .navegacio { max-height: 340px; visibility: visible; }
+    .navegacio a { min-height: 48px; }
+    .introduccio, .seccio { padding-top: 56px; padding-bottom: 56px; }
+    .entradeta { font-size: 18px; }
+}
+@media (prefers-reduced-motion: reduce) {
+    .boto, .navegacio { transition: none; }
+}
