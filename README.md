@@ -47,3 +47,7 @@ Afegides dues targetes amb número, títol, resum i enllaç a Música. Flex-wrap
 Afegits vinil, resplendor i ona SVG amb tres keyframes, controls per pausar el moviment i reduir la llum, i entrada de seccions vinculada a l’scroll sota @supports. La pausa utilitza animation-play-state i es respecta prefers-reduced-motion. Verificador estàtic de fase 2 superat; les proves visuals es documenten només quan es fan.
 
 Prova real del pas 8 al navegador integrat: el control de pausa deixa el vinil en estat paused; el control de llum porta l’opacitat del resplendor a zero. Les imatges carreguen i el document no desborda horitzontalment en la mida d’escriptori utilitzada.
+
+## Pas 9: primera discografia
+
+Afegits introducció de Música i tres àlbums amb portada local, alt, nom, any, descripció i fitxa oficial. Flex reparteix les targetes en tres, dues o una columna segons l’amplada; hover i focus disponibles, transicions reduïdes amb la preferència del sistema. Les ancles cap a discografia ja tenen destí. Comprovació estàtica superada; la resta d’àlbums, les pestanyes i el reproductor arriben als passos següents.

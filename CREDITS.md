@@ -19,3 +19,10 @@ Fonts consultades durant la implementació anterior del 12 de desembre de 2026 i
 ## Disseny i fonts
 
 Marca JC i icones SVG del projecte. Tipografies DM Sans i Barlow Condensed de Google Fonts. Implementació assistida amb IA.
+
+## Recursos afegits al pas 9
+
+| `greatest-works.jpg` | https://www.jvrmusic.com/upload/1641037103418707968/%E5%B0%81%E9%9D%A2%28%E6%9C%89%E5%AD%97%29%20%28002%29.jpg |
+| `bedtime-stories.jpg` | https://www.jvrmusic.com/upload/1150824722091610112/d_pic2.jpg |
+
+Fitxes oficials de Greatest Works of Art (2022) i Jay Chou’s Bedtime Stories (2016): els enllaços es troben a les targetes de Música. Mateixos titulars i drets que les imatges anteriors.

@@ -70,3 +70,31 @@
     .hero-cos *, .revela { animation: none !important; }
     .interruptor, .halo { transition: none; }
 }
+
+/* Música: introducció i primeres tres targetes de discografia. */
+.musica { padding-top: 70px; padding-bottom: 20px; }
+.titol-pagina { margin-bottom: 64px; max-width: 760px; }
+.titol-pagina h1 span { color: var(--accent); }
+.discografia { scroll-margin-top: 120px; }
+.discografia > h2 { font-size: 32px; }
+.disc { flex: 0 1 calc((100% - 48px) / 3); min-width: 0; padding-bottom: 20px; transition: transform .25s; }
+.disc:hover { transform: translateY(-6px); }
+.portada-disc { position: relative; display: block; overflow: hidden; border-radius: 8px; background: var(--superficie); }
+.portada-disc img { width: 100%; height: auto; aspect-ratio: 1; object-fit: contain; transition: transform .4s; }
+.portada-disc:hover img { transform: scale(1.035); }
+.fletxa-disc { position: absolute; right: 12px; bottom: 12px; display: flex; align-items: center; justify-content: center; width: 40px; height: 40px; border-radius: 50%; background: var(--text); color: var(--fons); }
+.any-disc { margin: 20px 0 8px; color: var(--accent); font-size: 11px; letter-spacing: 1px; }
+.disc h3 { font-size: 28px; line-height: 1.15; }
+.disc > p:not(.any-disc) { color: var(--suau); font-size: 14px; }
+.panell-albums { display: flex; flex-wrap: wrap; gap: 36px 24px; align-items: flex-start; }
+@media (max-width: 1000px) {
+    .disc { flex-basis: calc((100% - 24px) / 2); }
+}
+@media (max-width: 767px) {
+    .musica { padding-top: 48px; }
+    .titol-pagina { margin-bottom: 48px; }
+    .disc { flex-basis: 100%; }
+}
+@media (prefers-reduced-motion: reduce) {
+    .disc, .portada-disc img { transition: none; }
+}
