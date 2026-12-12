@@ -18,3 +18,22 @@
     .hero h1 { font-size: clamp(56px, 14vw, 80px); }
     .hero-visual { flex: auto; width: 100%; max-width: 430px; margin: 0 auto; padding-right: 20px; }
 }
+
+/* Nou àlbum: portada i presentació en dues columnes Flex. */
+.nou-disc { background: #e7ddd0; color: #242025; }
+.nou-disc .etiqueta { color: #8d342b; }
+.nou-disc .entradeta { color: #554c51; }
+.nou-disc .boto { background: #242025; border-color: #242025; color: white; }
+.nou-disc .boto:hover { background: transparent; color: #242025; }
+.destacat { display: flex; align-items: center; gap: 80px; }
+.portada-destacada { flex: 1; width: 40%; max-width: 410px; aspect-ratio: 1; object-fit: contain; border-radius: 6px; box-shadow: 0 14px 30px #24202520; }
+.destacat-text { flex: 1; min-width: 0; }
+.destacat h2 { font-size: clamp(48px, 5vw, 76px); }
+.enllac-font { display: block; width: fit-content; margin-top: 20px; font-size: 12px; }
+@media (max-width: 1000px) {
+    .destacat { gap: 40px; }
+}
+@media (max-width: 767px) {
+    .destacat { flex-direction: column; align-items: stretch; gap: 40px; }
+    .portada-destacada { flex: auto; width: 100%; align-self: center; }
+}

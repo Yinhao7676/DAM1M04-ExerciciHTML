@@ -33,3 +33,7 @@ Afegits checkbox accessible, etiqueta Menú, desplegament amb :checked, focus vi
 ## Pas 5: portada estàtica
 
 Afegits eslògan, presentació, fotografia local amb alt i botó cap a Música. El hero utilitza dues columnes Flex en escriptori i una columna sota 768 píxels. Les dimensions HTML de la fotografia reflecteixen el fitxer original; CSS en retalla el marc amb object-fit. Sense animacions ni controls en aquest pas. Comprovació estàtica de recursos i enllaços; prova visual pendent.
+
+## Pas 6: àlbum destacat
+
+Afegida la secció Children of the Sun amb portada local, resum, fitxa oficial i botó a Música. La portada i el text comparteixen una fila Flex en escriptori i s’apilen en mòbil. El segon botó del hero apunta a aquesta nova ancla. Fonts i crèdits utilitzats documentats a CREDITS.md. Comprovació estàtica superada; verificació visual pendent.
