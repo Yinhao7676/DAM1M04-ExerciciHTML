@@ -71,13 +71,24 @@
     .interruptor, .halo { transition: none; }
 }
 
-/* Música: introducció i primeres tres targetes de discografia. */
+/* Música: discografía, pestañas con radio y reproductor. */
 .musica { padding-top: 70px; padding-bottom: 20px; }
 .titol-pagina { margin-bottom: 64px; max-width: 760px; }
 .titol-pagina h1 span { color: var(--accent); }
 .discografia { scroll-margin-top: 120px; }
 .discografia > h2 { font-size: 32px; }
+.pestanyes { padding: 0; margin: 0; min-width: 0; border: 0; }
+.pestanya { display: inline-flex; align-items: center; gap: 20px; min-height: 48px; padding: 10px 24px; margin: 0 8px 24px 0; border: 1px solid var(--vora); border-radius: 30px; color: var(--suau); cursor: pointer; transition: background-color .25s, color .25s; }
+.pestanya span { font-size: 11px; }
+.pestanya:hover { border-color: var(--accent); }
+#albums:checked + .pestanya, #senzills:checked + .pestanya { background: var(--accent); border-color: var(--accent); color: var(--fons); }
+#albums:focus-visible + .pestanya, #senzills:focus-visible + .pestanya { outline: 2px solid var(--accent); outline-offset: 4px; }
+.panell-albums, .panell-senzills { display: flex; flex-wrap: wrap; gap: 36px 24px; align-items: flex-start; }
+.panell-senzills { display: none; }
+#senzills:checked ~ .panells .panell-albums { display: none; }
+#senzills:checked ~ .panells .panell-senzills { display: flex; }
 .disc { flex: 0 1 calc((100% - 48px) / 3); min-width: 0; padding-bottom: 20px; transition: transform .25s; }
+.panell-senzills .disc { flex-basis: calc((100% - 24px) / 2); }
 .disc:hover { transform: translateY(-6px); }
 .portada-disc { position: relative; display: block; overflow: hidden; border-radius: 8px; background: var(--superficie); }
 .portada-disc img { width: 100%; height: auto; aspect-ratio: 1; object-fit: contain; transition: transform .4s; }
@@ -86,15 +97,23 @@
 .any-disc { margin: 20px 0 8px; color: var(--accent); font-size: 11px; letter-spacing: 1px; }
 .disc h3 { font-size: 28px; line-height: 1.15; }
 .disc > p:not(.any-disc) { color: var(--suau); font-size: 14px; }
-.panell-albums { display: flex; flex-wrap: wrap; gap: 36px 24px; align-items: flex-start; }
+.single-art { display: flex; flex-direction: column; justify-content: space-between; min-height: 300px; padding: 28px; aspect-ratio: 1; border-radius: 8px; text-decoration: none; color: var(--text); font-family: 'Barlow Condensed', sans-serif; font-size: 52px; line-height: 1; }
+.single-art svg { width: 40px; height: 40px; }
+.single-nadal { background: radial-gradient(circle at 80% 10%, #b26946, transparent 70%), #423127; }
+.single-mojito { background: radial-gradient(circle at 0 0, #637f59, transparent 70%), #26484d; }
+.single-art:hover { color: white; }
+.nota-portada { color: var(--suau); font-size: 11px !important; line-height: 1.6; margin-top: 12px; }
+
 @media (max-width: 1000px) {
     .disc { flex-basis: calc((100% - 24px) / 2); }
 }
 @media (max-width: 767px) {
     .musica { padding-top: 48px; }
     .titol-pagina { margin-bottom: 48px; }
-    .disc { flex-basis: 100%; }
+    .disc, .panell-senzills .disc { flex-basis: 100%; }
+    .pestanya { padding: 10px 18px; gap: 12px; }
+    .single-art { min-height: 260px; }
 }
 @media (prefers-reduced-motion: reduce) {
-    .disc, .portada-disc img { transition: none; }
+    .disc, .portada-disc img, .pestanya { transition: none; }
 }

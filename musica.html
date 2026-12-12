@@ -39,10 +39,20 @@
         <h1>PREM PLAY.<br><span>TORNA-HI.</span></h1>
         <p class="entradeta">De les primeres melodies als nous horitzons. Descobreix una selecció de la música de Jay Chou.</p>
     </header>
+
     <section class="discografia" id="discografia" aria-labelledby="titol-discografia">
         <h2 id="titol-discografia">LA SEVA MÚSICA.</h2>
-        <div class="panell-albums" role="region" aria-label="Selecció d’àlbums">
-            <article class="disc">
+        <!-- Los radios comparten name: solo uno puede estar seleccionado. -->
+        <fieldset class="pestanyes">
+            <legend class="control">Mostra àlbums o senzills</legend>
+            <input class="control" type="radio" name="musica" id="albums" checked>
+            <label class="pestanya" for="albums">Àlbums <span>05</span></label>
+            <input class="control" type="radio" name="musica" id="senzills">
+            <label class="pestanya" for="senzills">Senzills <span>02</span></label>
+            <!-- El contenido es hermano posterior de los radios; CSS lo selecciona con ~. -->
+            <div class="panells">
+                <div class="panell-albums" role="region" aria-label="Selecció d’àlbums">
+                    <article class="disc">
                         <a class="portada-disc" href="https://www.jvrmusic.com/artist/gallery/detail/2037128764168736768?type=album" aria-label="Fitxa oficial de Children of the Sun">
                             <img src="imatges/children-of-the-sun.jpg" width="500" height="500" alt="Portada de Children of the Sun de Jay Chou" loading="lazy">
                             <span class="fletxa-disc" aria-hidden="true">↗</span>
@@ -51,7 +61,7 @@
                         <h3>Children of the Sun</h3>
                         <p>Una nova etapa de llum, melodies i imaginació visual.</p>
                     </article>
-            <article class="disc">
+                    <article class="disc">
                         <a class="portada-disc" href="https://www.jvrmusic.com/artist/gallery/detail/1551833317039542272?type=album" aria-label="Fitxa oficial de Greatest Works of Art">
                             <img src="imatges/greatest-works.jpg" width="500" height="500" alt="Portada de Greatest Works of Art de Jay Chou" loading="lazy">
                             <span class="fletxa-disc" aria-hidden="true">↗</span>
@@ -60,7 +70,7 @@
                         <h3>Greatest Works of Art</h3>
                         <p>Un viatge musical que connecta la pintura, el piano i la fantasia.</p>
                     </article>
-            <article class="disc">
+                    <article class="disc">
                         <a class="portada-disc" href="https://www.jvrmusic.com/artist/gallery/detail/1150824720824930304?type=album" aria-label="Fitxa oficial de Jay Chou’s Bedtime Stories">
                             <img src="imatges/bedtime-stories.jpg" width="500" height="500" alt="Portada de Jay Chou’s Bedtime Stories de Jay Chou" loading="lazy">
                             <span class="fletxa-disc" aria-hidden="true">↗</span>
@@ -69,7 +79,49 @@
                         <h3>Jay Chou’s Bedtime Stories</h3>
                         <p>Cançons que converteixen petites històries en escenes de cinema.</p>
                     </article>
-        </div>
+                    <article class="disc">
+                        <a class="portada-disc" href="https://www.jvrmusic.com/artist/gallery/detail/1151759216223064064?type=album" aria-label="Fitxa oficial de Aiyo, Not Bad">
+                            <img src="imatges/aiyo-not-bad.jpg" width="500" height="500" alt="Portada de Aiyo, Not Bad de Jay Chou" loading="lazy">
+                            <span class="fletxa-disc" aria-hidden="true">↗</span>
+                        </a>
+                        <p class="any-disc">ÀLBUM · 2014</p>
+                        <h3>Aiyo, Not Bad</h3>
+                        <p>Pop, ritmes urbans i una mirada juganera al seu univers sonor.</p>
+                    </article>
+                    <article class="disc">
+                        <a class="portada-disc" href="https://www.jvrmusic.com/artist/gallery/detail/1152151605810958336?type=album" aria-label="Fitxa oficial de Common Jasmine Orange">
+                            <img src="imatges/common-jasmine.jpg" width="500" height="500" alt="Portada de Common Jasmine Orange de Jay Chou" loading="lazy">
+                            <span class="fletxa-disc" aria-hidden="true">↗</span>
+                        </a>
+                        <p class="any-disc">ÀLBUM · 2004</p>
+                        <h3>Common Jasmine Orange</h3>
+                        <p>Una de les etapes que defineixen el seu llenguatge entre pop i tradició.</p>
+                    </article>
+                </div>
+                <div class="panell-senzills" role="region" aria-label="Selecció de senzills">
+                    <article class="disc">
+                        <a class="single-art single-nadal" href="https://www.youtube.com/watch?v=IXuhdnB2dAY" aria-label="Christmas Star, vídeo oficial a YouTube">
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><use href="imatges/icones.svg#music"/></svg>
+                            <span>CHRISTMAS<br>STAR</span>
+                        </a>
+                        <p class="any-disc">SENZILL · 2023</p>
+                        <h3>Christmas Star</h3>
+                        <p>Una cançó amb una atmosfera d’hivern, interpretada amb Gary Yang.</p>
+                        <p class="nota-portada">Composició gràfica del projecte; no és la portada oficial.</p>
+                    </article>
+                    <article class="disc">
+                        <a class="single-art single-mojito" href="https://www.youtube.com/watch?v=-biOGdYiF-I" aria-label="Mojito, vídeo oficial a YouTube">
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><use href="imatges/icones.svg#music"/></svg>
+                            <span>MOJITO</span>
+                        </a>
+                        <p class="any-disc">SENZILL · 2020</p>
+                        <h3>Mojito</h3>
+                        <p>Un canvi d’aire amb ritmes lluminosos i una invitació a moure’s.</p>
+                        <p class="nota-portada">Composició gràfica del projecte; no és la portada oficial.</p>
+                    </article>
+                </div>
+            </div>
+        </fieldset>
     </section>
 </main>
     <footer class="peu">

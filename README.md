@@ -51,3 +51,9 @@ Prova real del pas 8 al navegador integrat: el control de pausa deixa el vinil e
 ## Pas 9: primera discografia
 
 Afegits introducció de Música i tres àlbums amb portada local, alt, nom, any, descripció i fitxa oficial. Flex reparteix les targetes en tres, dues o una columna segons l’amplada; hover i focus disponibles, transicions reduïdes amb la preferència del sistema. Les ancles cap a discografia ja tenen destí. Comprovació estàtica superada; la resta d’àlbums, les pestanyes i el reproductor arriben als passos següents.
+
+## Pas 10: àlbums i senzills
+
+Completats cinc àlbums i dos senzills amb pestanyes radio, mateix name i selectors :checked. Només es mostra el panell seleccionat; focus visible i transicions reduïdes. Els gràfics dels senzills estan identificats com a composicions del projecte. Verificació estàtica de set targetes, estructura i recursos superada; la prova de clic i teclat es registra després de fer-la.
+
+Prova real del pas 10 al navegador integrat: clic a Senzills mostra aquest panell i oculta Àlbums; fletxa esquerra sobre el radio retorna a Àlbums i oculta Senzills.

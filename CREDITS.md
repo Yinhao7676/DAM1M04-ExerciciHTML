@@ -26,3 +26,12 @@ Marca JC i icones SVG del projecte. Tipografies DM Sans i Barlow Condensed de Go
 | `bedtime-stories.jpg` | https://www.jvrmusic.com/upload/1150824722091610112/d_pic2.jpg |
 
 Fitxes oficials de Greatest Works of Art (2022) i Jay Chou’s Bedtime Stories (2016): els enllaços es troben a les targetes de Música. Mateixos titulars i drets que les imatges anteriors.
+
+## Recursos afegits al pas 10
+
+| `aiyo-not-bad.jpg` | https://www.jvrmusic.com/upload/1153983503407386624/album_carousel_13.jpg |
+| `common-jasmine.jpg` | https://www.jvrmusic.com/upload/1153982365807284224/album_carousel_5.jpg |
+
+Fitxes oficials d’Aiyo, Not Bad (2014) i Common Jasmine Orange (2004): enllaçades a les targetes. Mateixos titulars i drets que les imatges anteriors.
+
+Els gràfics dels senzills són composicions del projecte, no portades oficials. Vídeos oficials: [Christmas Star (2023)](https://www.youtube.com/watch?v=IXuhdnB2dAY) i [Mojito (2020)](https://www.youtube.com/watch?v=-biOGdYiF-I).
