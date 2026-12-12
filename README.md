@@ -21,3 +21,7 @@ Comprovació estàtica dels metadades, un h1 per pàgina, existència dels CSS i
 ## Pas 2: identitat visual
 
 Afegits colors compartits, tipografia, contenidor centrat, estils dels títols i botons, hover i focus visible. La capçalera i el menú encara estan pendents. S’ha comprovat l’equilibri de claus del CSS i l’absència de Grid i estils interns.
+
+## Pas 3: capçalera i navegació
+
+Afegits marca local, cinc enllaços, pàgina actual amb aria-current, capçalera sticky, enllaç per saltar al contingut i copyright mínim. Els h1 són ara dins del main. Comprovació estàtica de cinc enllaços, un h1 i una pàgina actual per document. El menú mòbil i les pàgines de Diego continuen pendents.

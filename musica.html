@@ -14,15 +14,29 @@
     <link rel="stylesheet" href="pagines.css">
 </head>
 <body>
-    <header>
+    <a class="saltar" href="#contingut">Salta al contingut</a>
+<header class="capcalera">
+    <div class="contenidor capcalera-interior">
+        <a class="marca" href="index.html" aria-label="Jay Chou, inici">
+            <img src="imatges/marca.svg" width="44" height="44" alt="">
+            <span>JAY CHOU <small lang="zh-Hant">周杰倫</small></span>
+        </a>
+        <nav class="navegacio" aria-label="Navegació principal">
+            <a href="index.html">Inici</a>
+            <a href="musica.html" aria-current="page">Música</a>
+            <a href="historia.html">Història</a>
+            <a href="concerts.html">Concerts</a>
+            <a href="contacte.html">Contacte</a>
+        </nav>
+    </div>
+</header>
+    <main id="contingut" class="contenidor introduccio">
         <h1>Música de Jay Chou</h1>
-    </header>
-    <main>
         <p>Descobreix els àlbums i els senzills de Jay Chou.</p>
         <a href="index.html">Torna a l’inici</a>
     </main>
-    <footer>
-        <p>Web de Jay Chou - Exercici HTML</p>
-    </footer>
+    <footer class="peu">
+    <div class="contenidor"><p>© 2026 Jay Chou · Projecte acadèmic de Yinhao i Diego</p></div>
+</footer>
 </body>
 </html>
