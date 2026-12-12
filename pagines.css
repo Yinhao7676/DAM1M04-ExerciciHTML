@@ -37,3 +37,13 @@
     .destacat { flex-direction: column; align-items: stretch; gap: 40px; }
     .portada-destacada { flex: auto; width: 100%; align-self: center; }
 }
+
+/* Novetats: dues targetes flexibles amb salt de línia. */
+.novetats { display: flex; flex-wrap: wrap; gap: 24px; }
+.novetat { position: relative; flex: 1 1 320px; min-width: 0; padding: 32px; border: 1px solid var(--vora); border-radius: 10px; background: var(--superficie); }
+.novetat h3 { max-width: 350px; margin-bottom: 20px; }
+.novetat > p:not(.etiqueta) { color: var(--suau); }
+.numero-noticia { display: block; margin-bottom: 24px; color: var(--accent); font-family: 'Barlow Condensed', sans-serif; font-size: 48px; line-height: 1; }
+@media (max-width: 767px) {
+    .novetat { padding: 24px; }
+}

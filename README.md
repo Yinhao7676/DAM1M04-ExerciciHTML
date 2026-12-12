@@ -37,3 +37,7 @@ Afegits eslògan, presentació, fotografia local amb alt i botó cap a Música. 
 ## Pas 6: àlbum destacat
 
 Afegida la secció Children of the Sun amb portada local, resum, fitxa oficial i botó a Música. La portada i el text comparteixen una fila Flex en escriptori i s’apilen en mòbil. El segon botó del hero apunta a aquesta nova ancla. Fonts i crèdits utilitzats documentats a CREDITS.md. Comprovació estàtica superada; verificació visual pendent.
+
+## Pas 7: novetats
+
+Afegides dues targetes amb número, títol, resum i enllaç a Música. Flex-wrap permet que saltin de línia quan falta espai; en mòbil es redueix el padding. Les ancles internes de Música s’afegiran quan existeixin els seus destins. Recursos, estructura i enllaços locals comprovats estàticament; prova visual pendent.
