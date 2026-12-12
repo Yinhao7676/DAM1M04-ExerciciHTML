@@ -1,20 +1,46 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ca">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Jay Chou</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Música, discografia i univers creatiu de Jay Chou. Projecte acadèmic en català.">
+    <meta name="theme-color" content="#101014">
+    <title>Inici · Jay Chou</title>
+    <link rel="icon" href="imatges/marca.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="base.css">
+    <link rel="stylesheet" href="pagines.css">
 </head>
 <body>
-    <header>
-        <h1>Jay Chou</h1>
-    </header>
-    <main>
-        <p>Descobreix la música i la trajectòria de Jay Chou</p>
-    </main>
-    <footer>
-        <p>Web de Jay Chou - Exercici html</p>
-    </footer>
-
+<a class="saltar" href="#contingut">Salta al contingut</a>
+<header class="capcalera">
+    <div class="contenidor capcalera-interior">
+        <a class="marca" href="index.html" aria-label="Jay Chou, inici">
+            <img src="imatges/marca.svg" width="44" height="44" alt="">
+            <span>JAY CHOU <small lang="zh-Hant">周杰倫</small></span>
+        </a>
+        <!-- Checkbox: guarda el estado abierto/cerrado del menú sin JavaScript. -->
+        <input class="control" type="checkbox" id="menu-obert">
+        <label class="boto-menu" for="menu-obert"><span aria-hidden="true">☰</span> Menú</label>
+        <nav class="navegacio" aria-label="Navegació principal">
+            <a href="index.html" aria-current="page">Inici</a>
+            <a href="musica.html">Música</a>
+            <a href="historia.html">Història</a>
+            <a href="concerts.html">Concerts</a>
+            <a href="contacte.html">Contacte</a>
+        </nav>
+    </div>
+</header>
+<main id="contingut" class="contenidor introduccio">
+    <p class="etiqueta">Cantant · Compositor · Productor</p>
+    <h1>Jay Chou</h1>
+    <p class="entradeta">Descobreix la música i la trajectòria de Jay Chou.</p>
+    <a class="boto" href="musica.html">Explora la seva música <span aria-hidden="true">↗</span></a>
+</main>
+<footer class="peu">
+    <div class="contenidor"><p>© 2026 Jay Chou · Projecte acadèmic de Yinhao i Diego</p></div>
+</footer>
 </body>
 </html>
