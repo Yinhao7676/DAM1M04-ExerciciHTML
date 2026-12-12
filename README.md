@@ -29,3 +29,7 @@ Afegits marca local, cinc enllaços, pàgina actual amb aria-current, capçalera
 ## Pas 4: menú mòbil
 
 Afegits checkbox accessible, etiqueta Menú, desplegament amb :checked, focus visible, transicions i adaptació comuna a 1000 i 767 píxels. La preferència de moviment reduït desactiva transicions. Els fitxers css/base.css i css/pagines.css importen els estils arrel per compatibilitat amb les rutes de Diego. El verificador estàtic de la fase 1 comprova controls, etiquetes, navegació, recursos i regles responsive; la prova visual queda pendent.
+
+## Pas 5: portada estàtica
+
+Afegits eslògan, presentació, fotografia local amb alt i botó cap a Música. El hero utilitza dues columnes Flex en escriptori i una columna sota 768 píxels. Les dimensions HTML de la fotografia reflecteixen el fitxer original; CSS en retalla el marc amb object-fit. Sense animacions ni controls en aquest pas. Comprovació estàtica de recursos i enllaços; prova visual pendent.
