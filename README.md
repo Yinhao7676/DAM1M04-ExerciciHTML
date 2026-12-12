@@ -57,3 +57,9 @@ Afegits introducció de Música i tres àlbums amb portada local, alt, nom, any,
 Completats cinc àlbums i dos senzills amb pestanyes radio, mateix name i selectors :checked. Només es mostra el panell seleccionat; focus visible i transicions reduïdes. Els gràfics dels senzills estan identificats com a composicions del projecte. Verificació estàtica de set targetes, estructura i recursos superada; la prova de clic i teclat es registra després de fer-la.
 
 Prova real del pas 10 al navegador integrat: clic a Senzills mostra aquest panell i oculta Àlbums; fletxa esquerra sobre el radio retorna a Àlbums i oculta Senzills.
+
+## Pas 11: escolta
+
+Afegits iframe de Spotify amb title accessible, càrrega diferida i enllaç alternatiu al perfil. La secció utilitza Flex i s’apila en mòbil. Les ancles del botó de Música i de la notícia d’Inici apunten al reproductor existent. Verificador estàtic complet de fase 3 superat; la reproducció d’àudio no es dona per comprovada.
+
+Prova real del pas 11 al navegador integrat: Spotify carrega Jay Chou, controls i llista de cançons. No s’ha activat àudio. A 324 píxels CSS, el contenidor del reproductor passa a columna i no hi ha desbordament horitzontal del document.

@@ -35,3 +35,7 @@ Fitxes oficials de Greatest Works of Art (2022) i Jay Chou’s Bedtime Stories (
 Fitxes oficials d’Aiyo, Not Bad (2014) i Common Jasmine Orange (2004): enllaçades a les targetes. Mateixos titulars i drets que les imatges anteriors.
 
 Els gràfics dels senzills són composicions del projecte, no portades oficials. Vídeos oficials: [Christmas Star (2023)](https://www.youtube.com/watch?v=IXuhdnB2dAY) i [Mojito (2020)](https://www.youtube.com/watch?v=-biOGdYiF-I).
+
+## Reproductor del pas 11
+
+Servei extern de [Spotify, perfil de Jay Chou](https://open.spotify.com/artist/2elBjNSdBE2Y3f0j1mjrql). El contingut, la disponibilitat i la reproducció depenen del proveïdor i de la connexió.
