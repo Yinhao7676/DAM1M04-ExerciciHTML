@@ -1,0 +1,19 @@
+/* PÀGINA HISTÒRIA */
+
+/* Contingut principal */
+
+main {
+    padding: 30px;
+}
+
+main section {
+    margin-bottom: 50px;
+}
+
+/* Imatge de la biografia */
+
+.imatge-biografia {
+    width: 350px;
+    height: 280px;
+    object-fit: cover;
+}
