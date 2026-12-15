@@ -92,12 +92,37 @@
         <!-- Galeria -->
         <section>
             <h2>Galeria d'imatges</h2>
+              <div class="carrusel">
 
-            <img src="imatges/jay-estudi.jpg" alt="Jay Chou">
-            <img src="imatges/greatest-works.jpg"
-                 alt="Greatest Works of Art">
-            <img src="imatges/children-of-the-sun.jpg"
-                 alt="Children of the Sun">
+        <input type="radio" name="imatge" id="foto1" checked>
+        <input type="radio" name="imatge" id="foto2">
+        <input type="radio" name="imatge" id="foto3">
+
+        <div class="carrusel-contenidor">
+            <div class="carrusel-pista">
+
+                <div class="carrusel-element">
+                    <img src="imatges/jay-estudi.jpg" alt="Jay Chou">
+                </div>
+
+                <div class="carrusel-element">
+                    <img src="imatges/greatest-works.jpg" alt="Greatest Works of Art">
+                </div>
+
+                <div class="carrusel-element">
+                    <img src="imatges/children-of-the-sun.jpg" alt="Children of the Sun">
+                </div>
+
+            </div>
+        </div>
+
+        <div class="carrusel-botons">
+            <label for="foto1">1</label>
+            <label for="foto2">2</label>
+            <label for="foto3">3</label>
+        </div>
+
+    </div>
         </section>
 
     </main>
