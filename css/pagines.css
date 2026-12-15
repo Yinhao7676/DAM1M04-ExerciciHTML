@@ -1,19 +1,72 @@
-/* PÀGINA HISTÒRIA */
-
-/* Contingut principal */
-
-main {
+.historia {
     padding: 30px;
 }
 
-main section {
+.historia section {
     margin-bottom: 50px;
 }
 
-/* Imatge de la biografia */
+.historia h2 {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.historia p {
+    line-height: 1.7;
+}
 
 .imatge-biografia {
-    width: 350px;
-    height: 280px;
+    width: 300px;
+    height: 220px;
     object-fit: cover;
+    border-radius: 10px;
+}
+
+.historia section:last-child img {
+    width: 250px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin: 10px;
+}
+
+.historia ol {
+    list-style: none;
+    padding-left: 25px;
+    border-left: 3px solid #c9a46a;
+}
+
+.historia ol li {
+    background-color: #1c1c1c;
+    padding: 15px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    transition: transform 0.3s;
+}
+
+.historia ol li:hover {
+    transform: translateX(8px);
+}
+
+.historia ol h3 {
+    color: #c9a46a;
+    margin-top: 0;
+}
+
+.historia section:last-child {
+    text-align: center;
+}
+
+.historia section:last-child img {
+    width: 280px;
+    height: 190px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin: 10px;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.historia section:last-child img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 5px 20px rgba(201, 164, 106, 0.3);
 }
