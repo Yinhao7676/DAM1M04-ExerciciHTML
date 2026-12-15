@@ -188,6 +188,26 @@
     margin: 8px 0;
 }
 
+
+/* ESTAT DE LES ENTRADES */
+
+/* Concerts disponibles */
+.disponible {
+    border-left: 4px solid #6abf8a;
+}
+
+/* Concerts esgotats */
+.esgotat {
+    border-left: 4px solid #d96b6b;
+    opacity: 0.8;
+}
+
+/* Concerts finalitzats */
+.passat {
+    border-left: 4px solid #888888;
+    opacity: 0.6;
+}
+
 /* Adaptació a mòbils */
 
 @media (max-width: 600px) {
