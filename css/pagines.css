@@ -22,14 +22,6 @@
     border-radius: 10px;
 }
 
-.historia section:last-child img {
-    width: 250px;
-    height: 180px;
-    object-fit: cover;
-    border-radius: 10px;
-    margin: 10px;
-}
-
 .historia ol {
     list-style: none;
     padding-left: 25px;
@@ -55,20 +47,6 @@
 
 .historia section:last-child {
     text-align: center;
-}
-
-.historia section:last-child img {
-    width: 280px;
-    height: 190px;
-    object-fit: cover;
-    border-radius: 12px;
-    margin: 10px;
-    transition: transform 0.3s, box-shadow 0.3s;
-}
-
-.historia section:last-child img:hover {
-    transform: scale(1.05);
-    box-shadow: 0 5px 20px rgba(201, 164, 106, 0.3);
 }
 
 .carrusel {
@@ -158,4 +136,32 @@
         opacity: 1;
         transform: translateY(0);
     }
+}
+
+/* Adaptació a mòbils */
+
+@media (max-width: 600px) {
+
+    .historia {
+        padding: 15px;
+    }
+
+    .historia h2 {
+        font-size: 26px;
+    }
+
+    .imatge-biografia {
+        width: 100%;
+        max-width: 300px;
+        height: auto;
+    }
+
+    .carrusel-element img {
+        height: 220px;
+    }
+
+    .carrusel-botons label {
+        padding: 10px 14px;
+    }
+
 }
