@@ -138,6 +138,56 @@
     }
 }
 
+/* PAGINA DE CONCERTS */
+
+.concerts {
+    padding: 30px;
+}
+
+.concerts section {
+    margin-bottom: 50px;
+}
+
+.concerts h2 {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.concerts p {
+    line-height: 1.7;
+}
+
+/* Llista de concerts */
+
+.lista-concerts {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.concert {
+    background-color: #1c1c1c;
+    padding: 20px;
+    border-radius: 10px;
+    flex: 1 1 250px;
+    border-left: 4px solid #c9a46a;
+    transition: transform 0.3s;
+}
+
+.concert:hover {
+    transform: translateY(-5px);
+}
+
+.concert h3 {
+    color: #c9a46a;
+    margin-top: 0;
+}
+
+.concert p {
+    margin: 8px 0;
+}
+
 /* Adaptació a mòbils */
 
 @media (max-width: 600px) {
