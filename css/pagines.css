@@ -208,6 +208,59 @@
     opacity: 0.6;
 }
 
+.filtres {
+    margin: 25px 0;
+    display: flex;
+    gap: 10px;
+}
+
+/* Amagar els cercles dels radio */
+.concerts input[type="radio"] {
+    display: none;
+}
+
+/* Estil dels botons */
+.filtres label {
+    background-color: #1c1c1c;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+/* Color del filtre seleccionat */
+#tots:checked ~ .filtres label[for="tots"],
+#proxims:checked ~ .filtres label[for="proxims"],
+#esgotats:checked ~ .filtres label[for="esgotats"] {
+    background-color: #c9a46a;
+    color: #111111;
+}
+
+/* FUNCIONAMENT DELS FILTRES */
+
+
+#tots:checked ~ .lista-concerts .concert {
+    display: block;
+}
+
+
+#proxims:checked ~ .lista-concerts .concert {
+    display: none;
+}
+
+#proxims:checked ~ .lista-concerts .disponible {
+    display: block;
+}
+
+
+#esgotats:checked ~ .lista-concerts .concert {
+    display: none;
+}
+
+#esgotats:checked ~ .lista-concerts .esgotat {
+    display: block;
+}
+
 /* Adaptació a mòbils */
 
 @media (max-width: 600px) {
